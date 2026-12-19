@@ -17,6 +17,7 @@ Android 7.0 or newer, 64-bit (arm64) phones and tablets.
 
 | Release | File | SHA-256 |
 |---|---|---|
+| 1.2.29 (build 10229) | blinkconnect-v2-1.2.29-10229.apk and blinkconnect-v2.apk | `c9fa7c5f3d8a50e596d24ec45f648887dcc10e293b65d4231d1ecd2b429eafb1` |
 | 1.2.8 (build 10208) | blinkconnect-v2-1.2.8-10208.apk and blinkconnect-v2.apk | `bc7bb94a1c36fdd06338b24ea31bc31e9f4ee7ac7e132a8e097d8b0f9f8d3c2e` |
 
 On a computer: `shasum -a 256 blinkconnect-v2.apk` (macOS/Linux) or `certutil -hashfile blinkconnect-v2.apk SHA256` (Windows).
